@@ -42,6 +42,19 @@ wheels/
 *.xls
 *.xlsx
 
+# Large data files
+features.csv
+data_path.csv
+
+# Audio datasets
+ravdess-emotional-speech-audio/
+cremad/
+tess-toronto-emotional-speech-set-data/
+surrey-audiovisual-expressed-emotion-savee/
+*.wav
+*.mp3
+*.flac
+
 # OS files
 .DS_Store
 Thumbs.db
